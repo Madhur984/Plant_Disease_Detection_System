@@ -1,0 +1,22 @@
+{
+    // --- Python Environment Settings ---
+    // Manually sets the default Python interpreter for this project.
+    // This is the most important setting to ensure you are using your virtual environment.
+    "python.defaultInterpreterPath": "D:\\Hokage X Pirate king\\tomato_trainer\\venv\\Scripts\\python.exe",
+    // --- Code Linting and Analysis ---
+    // Enables a linter to check your code for errors and style issues.
+    "python.linting.enabled": true,
+    // Specifies which linter to use (e.g., pylint, flake8, or pylance).
+    "python.linting.pylintEnabled": true,
+    // --- Code Formatting ---
+    // Automatically formats your Python code when you save the file.
+    "editor.formatOnSave": true,
+    // Specifies which formatter to use (e.g., autopep8, black, or yapf).
+    "python.formatting.provider": "black",
+    // --- Terminal Settings ---
+    // Automatically activates the virtual environment in the integrated terminal.
+    "python.terminal.activateEnvironment": true,
+    // --- Jupyter Notebook Settings (if used) ---
+    // Specifies the kernel to use for Jupyter notebooks within VS Code.
+    "jupyter.jupyterServerType": "local"
+}
